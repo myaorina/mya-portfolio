@@ -1,79 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Mya Orina</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Mya Orina</title>
+  <meta name="description" content="Get in touch with Mya Orina.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="navbar">
-    <a href="index.html" class="logo">MO.</a>
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="about.html">ABOUT</a>
-        <a href="projects.html">MY WORK</a>
-        <a href="contact.html">CONTACT</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">mya<span>.</span>orina</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
     </nav>
-</header>
+  </header>
 
-<main class="contact-page">
+  <main id="main">
+    <header>
+      <p class="hand">let's be friends</p>
+      <h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Contact</h1>
+      <p style="max-width:38rem;margin-top:.8rem">Got a question, a project idea or just want to say hi? Send me a message.</p>
+    </header>
 
-    <section class="contact-heading">
-        <p class="small-heading">LET'S CONNECT ✦</p>
-        <h1>Say Hello!</h1>
-        <p>I'd love to hear from you.</p>
-    </section>
-
-    <section class="contact-content">
-
-        <div class="contact-message">
-            <p class="small-heading">A LITTLE NOTE</p>
-            <h2>Every connection starts somewhere.</h2>
-            <p>
-                Whether you'd like to discuss a project,
-                share an idea or simply say hello,
-                my inbox is open!
-            </p>
-            <p class="handwritten">Looking forward to hearing from you ♡</p>
+    <section class="section contact-grid" aria-label="Contact options">
+      <div class="window">
+        <div class="window-bar"><i></i><i></i><i></i><b>new-message.exe</b></div>
+        <div class="window-body">
+          <!-- This is a demonstration form. Connect a form service before collecting real messages. -->
+          <form>
+            <div>
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" value="Hello from your portfolio" readonly>
+            </div>
+            <div>
+              <label for="name">Your name <span class="req">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" minlength="2" maxlength="60" required autocomplete="name">
+            </div>
+            <div>
+              <label for="email">Email <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+            </div>
+            <div>
+              <label for="phone">Phone (optional)</label>
+              <input type="tel" id="phone" name="phone" placeholder="+254 700 000000" pattern="[+0-9 ]{7,16}">
+            </div>
+            <div>
+              <label for="reason">What's this about?</label>
+              <select id="reason" name="reason">
+                <option value="hello">Just saying hi</option>
+                <option value="project">A project idea</option>
+                <option value="job">A job or internship</option>
+                <option value="collab">Collaboration</option>
+              </select>
+            </div>
+            <fieldset>
+              <legend>How should I reply?</legend>
+              <label><input type="radio" name="reply" value="email" checked> Email</label>
+              <label><input type="radio" name="reply" value="phone"> Phone</label>
+            </fieldset>
+            <div>
+              <label for="mood">How pink is your day? <span class="hint">(0 to 10)</span></label>
+              <input type="range" id="mood" name="mood" min="0" max="10" value="7">
+            </div>
+            <div>
+              <label for="date">Best day to hear from me</label>
+              <input type="date" id="date" name="date">
+            </div>
+            <div>
+              <label for="color">Pick your favourite colour</label>
+              <input type="color" id="color" name="color" value="#e4577f">
+            </div>
+            <div>
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" name="message" placeholder="Tell me everything…" minlength="10" required></textarea>
+            </div>
+            <label><input type="checkbox" name="newsletter" value="yes"> Tell me when you post new projects</label>
+            <p class="hint" role="note">This form demonstrates different HTML form fields and validation. It is not connected to a message service yet.</p>
+            <button class="btn" type="button" disabled aria-disabled="true">Form preview — not connected</button>
+          </form>
         </div>
+      </div>
 
-        <div class="contact-details">
-            <p class="small-heading">GET IN TOUCH</p>
-
-            <div class="contact-item">
-                <span>EMAIL</span>
-                <a href="mailto:YOUR_EMAIL@example.com">
-                    YOUR EMAIL HERE
-                </a>
-            </div>
-
-            <div class="contact-item">
-                <span>INSTAGRAM</span>
-                <a href="#">YOUR INSTAGRAM</a>
-            </div>
-
-            <div class="contact-item">
-                <span>LOCATION</span>
-                <p>Kenya</p>
-            </div>
+      <aside>
+        <h2 style="font-size:1.8rem">Find me online</h2>
+        <ul class="socials">
+          <li><a href="https://github.com/myaorina">GitHub <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.instagram.com/mya.nvv">Instagram <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/mya-orina-8390bb440">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="mailto:mya.bobona@gmail.com">mya.bobona@gmail.com <span aria-hidden="true">✉</span></a></li>
+        </ul>
+        <div class="note" style="margin-top:2rem">
+          <h3>Reply time</h3>
+          <p>I usually reply within a couple of days. Cooking and chess may delay me.</p>
         </div>
-
+      </aside>
     </section>
+  </main>
 
-    <section class="contact-bottom">
-        <h2>Thank you for visiting!</h2>
-        <p>Made with creativity and a little bit of pink.</p>
-        <span>♡ MYA ORINA ♡</span>
-    </section>
+  <footer>
+    <p>Made with HTML, CSS and a lot of pink by Mya Orina</p>
+    <p>
+      <a href="https://github.com/myaorina">GitHub</a> ·
+      <a href="https://www.instagram.com/mya.nvv">Instagram</a> ·
+      <a href="contact.html">Say hi</a>
+    </p>
+  </footer>
 
-</main>
-
-<footer>
-    <p>MADE WITH LOVE BY MYA ORINA ♡</p>
-</footer>
-
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
 </body>
 </html>

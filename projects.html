@@ -1,74 +1,119 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Projects | Mya Orina</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Mya Orina</title>
+  <meta name="description" content="Data science and web projects by Mya Orina.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="navbar">
-    <a href="index.html" class="logo">MO.</a>
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="about.html">ABOUT</a>
-        <a href="projects.html">MY WORK</a>
-        <a href="contact.html">CONTACT</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">mya<span>.</span>orina</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
     </nav>
-</header>
+  </header>
 
-<main class="projects-page">
+  <main id="main">
+    <header>
+      <p class="hand">proof that I do the work</p>
+      <h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Projects</h1>
+      <p style="max-width:38rem;margin-top:.8rem">Here's what I've built so far and what each one taught me.</p>
+    </header>
 
-    <section class="projects-heading">
-        <p class="small-heading">A COLLECTION OF MY CREATIVITY ✦</p>
-        <h1>Things I've Created</h1>
-        <p>A little gallery of ideas, experiments and projects.</p>
+    <section class="section" aria-label="Project list">
+      <article class="project">
+        <figure class="project-visual">
+          <img src="images/project-superstore.svg" alt="Placeholder chart for the Global Superstore project" width="480" height="300">
+        </figure>
+        <div>
+          <h2>Global Superstore: sales &amp; profitability</h2>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Power BI</li><li>PowerPoint</li></ul>
+          <h3>What it does</h3>
+          <p>My data science capstone. It digs into the Global Superstore dataset to see where sales come from and which areas actually make profit. I cleaned and analysed the data in Python, then built dashboards in Power BI and presented the findings in a PowerPoint deck.</p>
+          <h3>What I learned</h3>
+          <p>High sales do not always mean high profit. I also learned how to turn raw rows into a story that a non-technical audience can follow.</p>
+          <div class="project-links">
+            <a class="btn" href="https://github.com/myaorina/DATA-SCIENCE-SC">View on GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project flip">
+        <figure class="project-visual">
+          <img src="images/project-loans.svg" alt="Placeholder chart for the loan approval project" width="480" height="300">
+        </figure>
+        <div>
+          <h2>Loan approval case study</h2>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ul>
+          <h3>What it does</h3>
+          <p>A case study on loan applicants. I explored applicant details to understand which factors relate to a loan being approved or rejected.</p>
+          <h3>What I learned</h3>
+          <p>Good analysis starts with asking the right questions. I practised cleaning messy data, comparing groups, and explaining my results clearly.</p>
+          <div class="project-links">
+            <a class="btn" href="https://github.com/myaorina/DATA-SCIENCE-SC">View on GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <figure class="project-visual">
+          <img src="images/project-tictactoe.svg" alt="Preview of the Tic Tac Toe game showing a 3 by 3 board with X and O marks" width="480" height="300">
+        </figure>
+        <div>
+          <h2>Tic Tac Toe game</h2>
+          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
+          <h3>What it does</h3>
+          <p>A playable tic tac toe game where two players take turns on a 3x3 grid, and the game spots a win or a draw.</p>
+          <h3>What I learned</h3>
+          <p>How to break a game into rules: whose turn it is, the winning combinations, and what happens when the board is full.</p>
+          <div class="project-links">
+            <a class="btn" href="https://kingwizzoh1601-prog.github.io/code---create-tic-tac-toe/">Play the game</a>
+            <a class="btn ghost" href="https://github.com/kingwizzoh1601-prog/code---create-tic-tac-toe">View on GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project flip">
+        <figure class="project-visual">
+          <img src="images/mya-placeholder.svg" alt="Screenshot placeholder of this portfolio site" width="400" height="460" style="aspect-ratio:480/300;object-fit:cover">
+        </figure>
+        <div>
+          <h2>This portfolio</h2>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>Git</li><li>GitHub Pages</li></ul>
+          <h3>What it does</h3>
+          <p>My first solo web project: a responsive, four-page site built with semantic HTML, CSS Grid and Flexbox, custom fonts, transforms and animation.</p>
+          <h3>What I learned</h3>
+          <p>Layout is a puzzle, and responsive design is easier when you plan for phones from day one.</p>
+          <div class="project-links">
+            <a class="btn ghost" href="https://github.com/myaorina/mya-portfolio">Source code</a>
+          </div>
+        </div>
+      </article>
     </section>
+  </main>
 
-    <section class="project-grid">
+  <footer>
+    <p>Made with HTML, CSS and a lot of pink by Mya Orina</p>
+    <p>
+      <a href="https://github.com/myaorina">GitHub</a> ·
+      <a href="https://www.instagram.com/mya.nvv">Instagram</a> ·
+      <a href="contact.html">Say hi</a>
+    </p>
+  </footer>
 
-        <article class="project-card">
-            <div class="project-image project-one">
-                <img src="images/taco-shop/taco.jpg.jpg" alt="Taco Shop project">
-                <span>01</span>
-            </div>
-            <p class="small-heading">WEB DESIGN</p>
-            <h2>Taco Shop Website</h2>
-            <p>A website project showcasing my HTML and CSS skills.</p>
-            <a href="#">EXPLORE PROJECT ↗</a>
-        </article>
-
-        <article class="project-card">
-            <div class="project-image project-two">
-    <img src="images/creative.jpg.jpg" alt="Creative workspace">
-    <span>02</span>
-</div>
-            <p class="small-heading">CREATIVE DESIGN</p>
-            <h2>My Creative Space</h2>
-            <p>A collection of visual ideas and inspiration.</p>
-            <a href="#">COMING SOON ↗</a>
-        </article>
-
-        <article class="project-card">
-            <div class="project-image project-one">
-    <img src="images/taco-shop/taco.jpg" alt="Taco Shop project">
-    <span>01</span>
-</div>
-            <p class="small-heading">PERSONAL BRANDING</p>
-            <h2>Mya Orina Portfolio</h2>
-            <p>A personal website reflecting my style and journey.</p>
-            <a href="index.html">VIEW WEBSITE ↗</a>
-        </article>
-
-    </section>
-
-</main>
-
-<footer>
-    <p>MADE WITH LOVE BY MYA ORINA ♡</p>
-</footer>
-
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
 </body>
 </html>

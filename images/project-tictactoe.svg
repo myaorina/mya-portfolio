@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="title desc">
+  <title id="title">Tic-Tac-Toe game preview</title>
+  <desc id="desc">A pink and cream tic-tac-toe board with X and O marks.</desc>
+  <rect width="480" height="300" rx="22" fill="#f8e9ed"/>
+  <rect x="126" y="18" width="228" height="264" rx="18" fill="#fffaf5" stroke="#d9a5b5" stroke-width="3"/>
+  <g stroke="#d9a5b5" stroke-width="5" stroke-linecap="round">
+    <path d="M202 83v152M278 83v152M145 135h190M145 185h190"/>
+  </g>
+  <g fill="none" stroke="#c84f79" stroke-width="8" stroke-linecap="round">
+    <path d="M161 97l26 26m0-26l-26 26M294 197l26 26m0-26l-26 26"/>
+  </g>
+  <g fill="none" stroke="#7d91a8" stroke-width="8">
+    <circle cx="240" cy="110" r="16"/><circle cx="164" cy="160" r="16"/><circle cx="240" cy="210" r="16"/>
+  </g>
+  <text x="240" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#8d4961">TIC TAC TOE</text>
+</svg>

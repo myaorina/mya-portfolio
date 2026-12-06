@@ -1,76 +1,85 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Mya | My Story</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Mya Orina</title>
+  <meta name="description" content="Learn about Mya Orina: her story, interests and the skills she is building.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="navbar">
-    <a href="index.html" class="logo">MO.</a>
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="about.html">ABOUT</a>
-        <a href="projects.html">MY WORK</a>
-        <a href="contact.html">CONTACT</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">mya<span>.</span>orina</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
     </nav>
-</header>
+  </header>
 
-<main class="about-page">
+  <main id="main">
+    <section class="about-top" aria-labelledby="about-title">
+      <figure class="polaroid">
+        <span class="tape" aria-hidden="true"></span>
+        <img src="images/mya.jpg" alt="Mya smiling" width="1000" height="1000">
+        <figcaption>hi, that's me</figcaption>
+      </figure>
 
-    <section class="about-heading">
-        <p class="small-heading">A LITTLE ABOUT ME ✦</p>
-        <h1>My Story</h1>
-        <p>Getting to know the girl behind the creativity.</p>
+      <div>
+        <p class="hand">the long version</p>
+        <h1 id="about-title" style="font-size:clamp(2.2rem,5vw,3.6rem)">About me</h1>
+        <p style="margin-top:1rem">I'm Mya, and I'm teaching myself to think in data. I'm studying data science and web development, because I want to analyse the numbers <em>and</em> be able to present them beautifully.</p>
+        <p>My plan is simple: break into data science first, earn well, and build the soft life I've been dreaming about. I'm also excited about the future, so I'm happy to use AI as a tool while I learn, as long as I understand what I'm shipping.</p>
+        <ul class="fact-list">
+          <li><span aria-hidden="true">🏊‍♀️</span><span>Swimming is my reset button.</span></li>
+          <li><span aria-hidden="true">🎹</span><span>Piano keys and shower concerts, both count.</span></li>
+          <li><span aria-hidden="true">♟️</span><span>Chess and fast mental maths keep my brain sharp.</span></li>
+          <li><span aria-hidden="true">🎯</span><span>Sport shooting (rifle and pistol) teaches me patience and focus.</span></li>
+          <li><span aria-hidden="true">🍳</span><span>I cook a lot, and I love kids.</span></li>
+          <li><span aria-hidden="true">🍿</span><span>Romcoms are always the answer.</span></li>
+        </ul>
+      </div>
     </section>
 
-    <section class="about-layout">
-
-        <div class="about-photo">
-    <img src="images/profile.png.png" alt="Mya Orina">
-</div>
-
-        <div class="about-text">
-            <p class="small-heading">HELLO, LOVELY!</p>
-            <h2>I'm Mya Orina.</h2>
-            <p>
-                Welcome to my little corner of the internet!
-                I'm passionate about learning, creativity
-                and discovering new ways to express myself.
-            </p>
-            <p>
-                This portfolio is a reflection of my journey,
-                my interests and the things I'm creating
-                along the way.
-            </p>
-            <p class="handwritten">With love, Mya ♡</p>
-        </div>
-
+    <section class="section" aria-labelledby="skills-title">
+      <span class="hand">my toolkit</span>
+      <h2 id="skills-title">What I'm learning</h2>
+      <div class="grid-3">
+        <article class="note"><h3>Data</h3><p>Cleaning, exploring and understanding datasets.</p><ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li></ul></article>
+        <article class="note"><h3>Visuals</h3><p>Charts and dashboards that tell a story.</p><ul class="tags"><li>Matplotlib</li><li>Power BI</li><li>PowerPoint</li></ul></article>
+        <article class="note"><h3>Web</h3><p>Building and shipping pages like this one.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li></ul></article>
+      </div>
     </section>
 
-    <section class="about-values">
-        <div>
-            <p class="small-heading">01 — CREATIVITY</p>
-            <h2>Always creating.</h2>
-        </div>
-        <div>
-            <p class="small-heading">02 — GROWTH</p>
-            <h2>Always learning.</h2>
-        </div>
-        <div>
-            <p class="small-heading">03 — DREAMS</p>
-            <h2>Always imagining.</h2>
-        </div>
+    <section class="section" aria-labelledby="path-title">
+      <span class="hand">the roadmap</span>
+      <h2 id="path-title">Where I'm headed</h2>
+      <ol class="timeline">
+        <li><h3>Now</h3><p>Learning data science fundamentals and publishing my first projects on GitHub.</p></li>
+        <li><h3>Next</h3><p>Growing my portfolio with more real datasets, dashboards and write-ups.</p></li>
+        <li><h3>Then</h3><p>A data science role, then the soft life I'm working towards.</p></li>
+      </ol>
     </section>
+  </main>
 
-</main>
+  <footer>
+    <p>Made with HTML, CSS and a lot of pink by Mya Orina</p>
+    <p>
+      <a href="https://github.com/myaorina">GitHub</a> ·
+      <a href="https://www.instagram.com/mya.nvv">Instagram</a> ·
+      <a href="contact.html">Say hi</a>
+    </p>
+  </footer>
 
-<footer>
-    <p>MADE WITH LOVE BY MYA ORINA ♡</p>
-</footer>
-
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
 </body>
 </html>

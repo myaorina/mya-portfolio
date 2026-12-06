@@ -1,152 +1,104 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mya Orina | My Creative World</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mya Orina | Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Mya Orina, an aspiring data scientist building with Python, Power BI, HTML and CSS.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Figtree:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="navbar">
-        <a href="index.html" class="logo">MO.</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">mya<span>.</span>orina</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <nav>
-            <a href="index.html">HOME</a>
-            <a href="about.html">ABOUT</a>
-            <a href="projects.html">MY WORK</a>
-            <a href="contact.html">CONTACT</a>
-        </nav>
-    </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="hand">welcome to my little corner of the internet</p>
+        <h1 id="hero-title">Hi, I'm Mya. I turn messy data into <em>pretty answers</em><span class="cursor" aria-hidden="true"></span></h1>
+        <p class="lead">I'm learning data science, one dataset at a time, and building the web skills to show it off. This is my portfolio: who I am, what I love, and what I've made so far.</p>
+        <div class="btn-row">
+          <a class="btn" href="projects.html">See my projects</a>
+          <a class="btn ghost" href="about.html">Meet me</a>
+        </div>
+      </div>
 
-    <main>
-        <section class="hero">
+      <div class="collage">
+        <figure class="polaroid">
+          <span class="tape" aria-hidden="true"></span>
+          <img src="images/mya.jpg" alt="Portrait of Mya" width="1000" height="1000">
+          <figcaption>mya, data girl in progress</figcaption>
+        </figure>
+        <div class="stickers"><span class="sticker s1">pandas</span><span class="sticker s2">power bi</span><span class="sticker s3">soft life loading…</span></div>
+      </div>
+    </section>
 
-            <p class="intro">WELCOME TO MY LITTLE WORLD ✦</p>
+    <section class="section" aria-labelledby="now-title">
+      <span class="hand">what I'm up to</span>
+      <h2 id="now-title">My current setup</h2>
+      <div class="grid-2">
+        <article class="window">
+          <div class="window-bar"><i></i><i></i><i></i><b>now.txt</b></div>
+          <div class="window-body terminal">
+            <div><span class="k">learning:</span> Python, Pandas, NumPy</div>
+            <div><span class="k">visualizing:</span> Matplotlib, Power BI</div>
+            <div><span class="k">building:</span> HTML, CSS, JavaScript, Git</div>
+            <div><span class="k">goal:</span> data scientist first, soft life next</div>
+          </div>
+        </article>
+        <article class="window">
+          <div class="window-bar"><i></i><i></i><i></i><b>about-me.md</b></div>
+          <div class="window-body">
+            <p>I love numbers, quick mental maths, and a good chess game. Off-screen you'll find me swimming, cooking, playing piano, or watching a romcom.</p>
+            <p style="margin-top:.8rem"><a href="about.html">Read my full story</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-            <h1 class="signature">Mya Orina</h1>
+    <section class="section" aria-labelledby="featured-title">
+      <span class="hand">fresh off my laptop</span>
+      <h2 id="featured-title">Featured projects</h2>
+      <div class="grid-2">
+        <article class="note">
+          <h3>Global Superstore capstone</h3>
+          <p>Sales and profitability analysis using Python and Power BI.</p>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>Power BI</li></ul>
+        </article>
+        <article class="note">
+          <h3>Loan approval case study</h3>
+          <p>Looking at loan applicants to understand who gets approved and why.</p>
+          <ul class="tags"><li>Python</li><li>NumPy</li><li>Matplotlib</li></ul>
+        </article>
+      </div>
+      <div class="btn-row"><a class="btn" href="projects.html">All the details</a></div>
+    </section>
+  </main>
 
-            <p class="tagline">
-                CREATIVE MIND · DREAMER · DEVELOPER
-            </p>
+  <footer>
+    <p>Made with HTML, CSS and a lot of pink by Mya Orina</p>
+    <p>
+      <a href="https://github.com/myaorina">GitHub</a> ·
+      <a href="https://www.instagram.com/mya.nvv">Instagram</a> ·
+      <a href="contact.html">Say hi</a>
+    </p>
+  </footer>
 
-            <div class="hero-image">
-                <img src="images/profile.png.png" alt="Portrait of Mya Orina">
-            </div>
-            
-<div class="profile-sticker">
-    <span class="sticker-star">✦</span>
-    <p class="small-heading">GET TO KNOW ME</p>
-    <h3>Mya Orina</h3>
-    <p>Dreaming, creating & growing ♡</p>
-    <a href="about.html">MY STORY ↗</a>
-</div>
-
-            <p class="hero-description">
-                A little space to share my story, creativity,
-                projects and everything that inspires me.
-            </p>
-
-            <a href="about.html" class="discover-btn">
-                DISCOVER MY WORLD ↗
-            </a>
-
-            <span class="star star-one">✳</span>
-            <span class="star star-two">✧</span>
-            <span class="star star-three">✳</span>
-            <div class="decor-note note-left">
-    creating my own little world ♡
-</div>
-
-<div class="decor-note note-right">
-    DREAM BIG ✦
-</div>
-
-<div class="decor-star">✳</div>
-<div class="decor-heart">♡</div>
-
-
-<div class="scrapbook-sticker sticker-flower">
-    ✿
-</div>
-
-<div class="scrapbook-sticker sticker-label">
-    MADE WITH LOVE ♡
-</div>
-
-<div class="scrapbook-sticker sticker-sparkle">
-    ✧
-</div>
-
-        </section>
-
-        
-<section class="editorial-grid">
-
-    <div class="story-card">
-        <p class="small-heading">01 — A LITTLE INTRODUCTION</p>
-        <h2>Behind the girl</h2>
-        <p>
-            Welcome to my world! I'm Mya Orina,
-            and this is where I share my creativity,
-            interests and journey.
-        </p>
-        <a href="about.html">READ MY STORY ↗</a>
-    </div>
-
-    <div class="journey-card">
-        <p class="small-heading">02 — MY JOURNEY</p>
-        <h2>Growing & creating.</h2>
-        <p>
-            Every new skill is another step
-            towards becoming who I dream of being.
-        </p>
-    </div>
-
-    <div class="values-card">
-        <p class="small-heading">03 — WHAT I LOVE</p>
-        <h2>Creativity is my language.</h2>
-        <p>Learning · Designing · Exploring · Creating</p>
-    </div>
-
-    <div class="work-card">
-        <p class="small-heading">04 — THE PORTFOLIO</p>
-        <h2>A collection of my work.</h2>
-        <a href="projects.html">EXPLORE MY PROJECTS ↗</a>
-    </div>
-
-</section>
-
-<section class="magazine-panels">
-
-    <div class="magazine-cream">
-        <p class="small-heading">✦ A NOTE TO MYSELF</p>
-        <h2>Keep dreaming.<br>Keep becoming.</h2>
-        <p>
-            Every chapter brings something new.
-            This is only the beginning of my story.
-        </p>
-        <span class="panel-signature">Mya ♡</span>
-    </div>
-
-    <div class="magazine-green">
-        <p class="small-heading">MY CREATIVE JOURNEY — 2026</p>
-        <h2>Growing into my own.</h2>
-        <p>
-            Exploring new ideas, developing my skills
-            and creating things that inspire me.
-        </p>
-        <span class="journey-star">✳</span>
-    </div>
-
-</section>
-
-    </main>
-
-    <footer>
-        <p>MADE WITH LOVE BY MYA ORINA ♡</p>
-    </footer>
-
+  <a class="to-top" href="#top" aria-label="Back to top">↑</a>
 </body>
 </html>
